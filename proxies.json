@@ -1,0 +1,773 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-05T04:28:30.771453536Z",
+  "probe_url": "http://icanhazip.com/",
+  "proxies": [
+    {
+      "type": "http",
+      "host": "158.58.187.50",
+      "port": 8080,
+      "exit_ip": "158.58.187.50",
+      "exit_country": "IR",
+      "ping_ms": 202,
+      "speed_kbps": 1978,
+      "iran_ok": true,
+      "uptime_24h": 0.75,
+      "first_seen": "2026-12-02T04:40:07.64304719Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "geonode-ir",
+        "monosans-http",
+        "proxifly-all",
+        "proxifly-ir",
+        "proxyscrape-ir",
+        "zloi-http"
+      ],
+      "score": 0.859,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "185.142.156.203",
+      "port": 80,
+      "exit_ip": "185.142.156.203",
+      "exit_country": "IR",
+      "ping_ms": 203,
+      "speed_kbps": 1308,
+      "iran_ok": true,
+      "uptime_24h": 0.729,
+      "first_seen": "2026-10-14T10:19:20.122531914Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http"
+      ],
+      "score": 0.839
+    },
+    {
+      "type": "http",
+      "host": "185.100.45.93",
+      "port": 8080,
+      "exit_ip": "185.100.45.93",
+      "exit_country": "IR",
+      "ping_ms": 217,
+      "speed_kbps": 602,
+      "iran_ok": true,
+      "uptime_24h": 0.583,
+      "first_seen": "2026-10-17T17:20:44.887627311Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "monosans-http",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.754
+    },
+    {
+      "type": "http",
+      "host": "46.209.30.11",
+      "port": 8080,
+      "exit_ip": "46.209.30.11",
+      "exit_country": "IR",
+      "ping_ms": 1228,
+      "speed_kbps": 905,
+      "iran_ok": true,
+      "uptime_24h": 0.708,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "monosans-http",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.683
+    },
+    {
+      "type": "socks5",
+      "host": "94.183.150.152",
+      "port": 1080,
+      "exit_ip": "94.183.150.152",
+      "exit_country": "IR",
+      "ping_ms": 205,
+      "speed_kbps": 1413,
+      "iran_ok": true,
+      "uptime_24h": 0.187,
+      "first_seen": "2026-11-03T15:18:48.609560581Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-socks5",
+        "hookzof-socks5",
+        "proxifly-all",
+        "proxifly-ir",
+        "proxyscrape-ir"
+      ],
+      "score": 0.597,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "158.58.187.50",
+      "port": 3128,
+      "exit_ip": "158.58.187.50",
+      "exit_country": "IR",
+      "ping_ms": 196,
+      "speed_kbps": 2021,
+      "iran_ok": false,
+      "uptime_24h": 0.333,
+      "first_seen": "2026-12-02T04:40:07.64304719Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5",
+        "iplocate",
+        "monosans-http",
+        "proxifly-all",
+        "proxifly-ir",
+        "proxyscrape-ir",
+        "speedx-http",
+        "speedx-socks5",
+        "sunny9577"
+      ],
+      "score": 0.573,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "194.150.68.101",
+      "port": 6010,
+      "exit_ip": "194.150.68.101",
+      "exit_country": "IR",
+      "ping_ms": 1294,
+      "speed_kbps": 344,
+      "iran_ok": true,
+      "uptime_24h": 0.52,
+      "first_seen": "2026-10-11T19:36:13.116424959Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.567,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "185.129.213.210",
+      "port": 8080,
+      "exit_ip": "185.129.213.210",
+      "exit_country": "IR",
+      "ping_ms": 2312,
+      "speed_kbps": 1260,
+      "iran_ok": true,
+      "uptime_24h": 0.437,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.465
+    },
+    {
+      "type": "http",
+      "host": "89.46.219.131",
+      "port": 80,
+      "exit_ip": "89.46.219.130",
+      "exit_country": "IR",
+      "ping_ms": 2376,
+      "speed_kbps": 459,
+      "iran_ok": true,
+      "uptime_24h": 0.479,
+      "first_seen": "2026-11-05T07:57:58.216352995Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "monosans-http",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.46
+    },
+    {
+      "type": "http",
+      "host": "185.145.185.218",
+      "port": 8080,
+      "exit_ip": "185.145.185.216",
+      "exit_country": "IR",
+      "ping_ms": 1289,
+      "speed_kbps": 146,
+      "iran_ok": true,
+      "uptime_24h": 0.312,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http"
+      ],
+      "score": 0.454
+    },
+    {
+      "type": "http",
+      "host": "193.178.203.141",
+      "port": 8080,
+      "exit_ip": "193.178.203.140",
+      "exit_country": "IR",
+      "ping_ms": 240,
+      "speed_kbps": 579,
+      "iran_ok": false,
+      "uptime_24h": 0.125,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5"
+      ],
+      "score": 0.444
+    },
+    {
+      "type": "http",
+      "host": "85.133.162.37",
+      "port": 8080,
+      "exit_ip": "85.133.162.38",
+      "exit_country": "IR",
+      "ping_ms": 2293,
+      "speed_kbps": 385,
+      "iran_ok": true,
+      "uptime_24h": 0.416,
+      "first_seen": "2026-10-10T21:51:36.015263087Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.427,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "193.178.203.140",
+      "port": 8080,
+      "exit_ip": "193.178.203.140",
+      "exit_country": "IR",
+      "ping_ms": 4324,
+      "speed_kbps": 1189,
+      "iran_ok": true,
+      "uptime_24h": 0.312,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http"
+      ],
+      "score": 0.407
+    },
+    {
+      "type": "http",
+      "host": "79.127.53.170",
+      "port": 8080,
+      "exit_ip": "79.127.53.170",
+      "exit_country": "IR",
+      "ping_ms": 1241,
+      "speed_kbps": 471,
+      "iran_ok": true,
+      "uptime_24h": 0.104,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5"
+      ],
+      "score": 0.394,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "81.12.70.99",
+      "port": 8080,
+      "exit_ip": "81.12.70.99",
+      "exit_country": "IR",
+      "ping_ms": 4381,
+      "speed_kbps": 772,
+      "iran_ok": true,
+      "uptime_24h": 0.291,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.387,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "185.214.39.2",
+      "port": 9944,
+      "exit_ip": "185.214.39.2",
+      "exit_country": "IR",
+      "ping_ms": 2333,
+      "speed_kbps": 725,
+      "iran_ok": true,
+      "uptime_24h": 0.291,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http"
+      ],
+      "score": 0.386
+    },
+    {
+      "type": "http",
+      "host": "80.191.46.62",
+      "port": 1090,
+      "exit_ip": "80.191.46.61",
+      "exit_country": "IR",
+      "ping_ms": 3278,
+      "speed_kbps": 484,
+      "iran_ok": true,
+      "uptime_24h": 0.312,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.386,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "85.133.162.34",
+      "port": 8080,
+      "exit_ip": "85.133.162.38",
+      "exit_country": "IR",
+      "ping_ms": 3279,
+      "speed_kbps": 505,
+      "iran_ok": true,
+      "uptime_24h": 0.291,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "proxifly-all",
+        "proxifly-ir",
+        "proxyscrape-ir",
+        "speedx-http"
+      ],
+      "score": 0.377
+    },
+    {
+      "type": "http",
+      "host": "193.19.145.194",
+      "port": 8080,
+      "exit_ip": "193.19.145.194",
+      "exit_country": "IR",
+      "ping_ms": 1265,
+      "speed_kbps": 0,
+      "iran_ok": true,
+      "uptime_24h": 0.354,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.359
+    },
+    {
+      "type": "http",
+      "host": "185.126.5.223",
+      "port": 8080,
+      "exit_ip": "185.126.5.223",
+      "exit_country": "IR",
+      "ping_ms": 1247,
+      "speed_kbps": 0,
+      "iran_ok": false,
+      "uptime_24h": 0.541,
+      "first_seen": "2026-11-11T15:23:40.816011587Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "monosans-http",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.346
+    },
+    {
+      "type": "http",
+      "host": "5.63.9.218",
+      "port": 10808,
+      "exit_ip": "5.63.9.218",
+      "exit_country": "IR",
+      "ping_ms": 7386,
+      "speed_kbps": 428,
+      "iran_ok": true,
+      "uptime_24h": 0.229,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "monosans-http",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.345,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "94.183.6.226",
+      "port": 9090,
+      "exit_ip": "94.183.6.226",
+      "exit_country": "IR",
+      "ping_ms": 249,
+      "speed_kbps": 0,
+      "iran_ok": false,
+      "uptime_24h": 0.229,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5",
+        "geonode-ir",
+        "proxifly-all",
+        "proxifly-ir",
+        "speedx-http",
+        "speedx-socks5",
+        "sunny9577"
+      ],
+      "score": 0.34,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "31.47.38.2",
+      "port": 80,
+      "exit_ip": "31.47.38.2",
+      "exit_country": "IR",
+      "ping_ms": 1272,
+      "speed_kbps": 0,
+      "iran_ok": true,
+      "uptime_24h": 0.312,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5"
+      ],
+      "score": 0.339
+    },
+    {
+      "type": "http",
+      "host": "78.157.46.76",
+      "port": 8090,
+      "exit_ip": "78.157.46.76",
+      "exit_country": "IR",
+      "ping_ms": 2297,
+      "speed_kbps": 1274,
+      "iran_ok": false,
+      "uptime_24h": 0.354,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5",
+        "proxifly-all",
+        "proxifly-ir",
+        "speedx-http",
+        "speedx-socks5",
+        "sunny9577"
+      ],
+      "score": 0.327
+    },
+    {
+      "type": "http",
+      "host": "78.39.253.48",
+      "port": 8080,
+      "exit_ip": "78.39.253.48",
+      "exit_country": "IR",
+      "ping_ms": 259,
+      "speed_kbps": 0,
+      "iran_ok": false,
+      "uptime_24h": 0.166,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5"
+      ],
+      "score": 0.31
+    },
+    {
+      "type": "http",
+      "host": "185.145.185.217",
+      "port": 8080,
+      "exit_ip": "185.145.185.216",
+      "exit_country": "IR",
+      "ping_ms": 2246,
+      "speed_kbps": 0,
+      "iran_ok": true,
+      "uptime_24h": 0.416,
+      "first_seen": "2026-11-03T15:18:48.609560581Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.288
+    },
+    {
+      "type": "http",
+      "host": "5.202.120.92",
+      "port": 8080,
+      "exit_ip": "5.202.120.92",
+      "exit_country": "IR",
+      "ping_ms": 5349,
+      "speed_kbps": 104,
+      "iran_ok": true,
+      "uptime_24h": 0.166,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "mmpx12-http",
+        "monosans-http",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.284,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "80.191.46.61",
+      "port": 1090,
+      "exit_ip": "80.191.46.61",
+      "exit_country": "IR",
+      "ping_ms": 3276,
+      "speed_kbps": 0,
+      "iran_ok": false,
+      "uptime_24h": 0.6,
+      "first_seen": "2026-11-29T21:50:01.399766937Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "monosans-http",
+        "proxifly-all",
+        "proxifly-ir",
+        "proxyscrape-ir"
+      ],
+      "score": 0.27,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "195.181.40.34",
+      "port": 8080,
+      "exit_ip": "2.181.30.87",
+      "exit_country": "IR",
+      "ping_ms": 7375,
+      "speed_kbps": 1741,
+      "iran_ok": false,
+      "uptime_24h": 0.187,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5",
+        "geonode-ir",
+        "monosans-http",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.26,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "81.90.144.171",
+      "port": 9000,
+      "exit_ip": "81.90.144.170",
+      "exit_country": "IR",
+      "ping_ms": 5320,
+      "speed_kbps": 65,
+      "iran_ok": false,
+      "uptime_24h": 0.333,
+      "first_seen": "2026-11-22T22:32:19.718559258Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "geonode-ir",
+        "proxifly-all",
+        "proxifly-ir",
+        "proxyscrape-ir",
+        "speedx-http"
+      ],
+      "score": 0.248,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "109.230.83.178",
+      "port": 5060,
+      "exit_ip": "109.230.83.178",
+      "exit_country": "IR",
+      "ping_ms": 19531,
+      "speed_kbps": 0,
+      "iran_ok": true,
+      "uptime_24h": 0.25,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "monosans-http",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.213,
+      "probe_ok": true
+    },
+    {
+      "type": "http",
+      "host": "178.252.171.230",
+      "port": 8080,
+      "exit_ip": "178.252.171.226",
+      "exit_country": "IR",
+      "ping_ms": 1288,
+      "speed_kbps": 0,
+      "iran_ok": false,
+      "uptime_24h": 0.208,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "monosans-http"
+      ],
+      "score": 0.19
+    },
+    {
+      "type": "http",
+      "host": "85.9.87.26",
+      "port": 8080,
+      "exit_ip": "85.9.87.26",
+      "exit_country": "IR",
+      "ping_ms": 1269,
+      "speed_kbps": 0,
+      "iran_ok": false,
+      "uptime_24h": 0.187,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5"
+      ],
+      "score": 0.183
+    },
+    {
+      "type": "http",
+      "host": "2.188.229.150",
+      "port": 7020,
+      "exit_ip": "2.188.229.150",
+      "exit_country": "IR",
+      "ping_ms": 1243,
+      "speed_kbps": 0,
+      "iran_ok": false,
+      "uptime_24h": 0.166,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http"
+      ],
+      "score": 0.177
+    },
+    {
+      "type": "http",
+      "host": "86.104.84.62",
+      "port": 8080,
+      "exit_ip": "86.104.84.62",
+      "exit_country": "IR",
+      "ping_ms": 2299,
+      "speed_kbps": 0,
+      "iran_ok": false,
+      "uptime_24h": 0.277,
+      "first_seen": "2026-11-23T14:53:57.020773361Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5",
+        "proxifly-all",
+        "proxifly-ir",
+        "speedx-http"
+      ],
+      "score": 0.125
+    },
+    {
+      "type": "http",
+      "host": "77.104.76.230",
+      "port": 9001,
+      "exit_ip": "77.104.76.230",
+      "exit_country": "IR",
+      "ping_ms": 3288,
+      "speed_kbps": 0,
+      "iran_ok": false,
+      "uptime_24h": 0.187,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.084
+    },
+    {
+      "type": "http",
+      "host": "178.252.171.226",
+      "port": 8080,
+      "exit_ip": "178.252.171.226",
+      "exit_country": "IR",
+      "ping_ms": 2280,
+      "speed_kbps": 0,
+      "iran_ok": false,
+      "uptime_24h": 0.145,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-http",
+        "ercin-socks5",
+        "geonode-ir",
+        "proxifly-all",
+        "proxifly-ir"
+      ],
+      "score": 0.066,
+      "probe_ok": true
+    },
+    {
+      "type": "socks5",
+      "host": "178.252.165.226",
+      "port": 1080,
+      "exit_ip": "178.252.165.226",
+      "exit_country": "IR",
+      "ping_ms": 7404,
+      "speed_kbps": 0,
+      "iran_ok": false,
+      "uptime_24h": 0.02,
+      "first_seen": "2026-10-10T00:05:31.23818678Z",
+      "last_ok": "2026-12-05T04:28:30.771453536Z",
+      "sources": [
+        "ercin-socks5",
+        "geonode-ir",
+        "iplocate",
+        "speedx-socks5"
+      ],
+      "score": 0.009
+    }
+  ]
+}
